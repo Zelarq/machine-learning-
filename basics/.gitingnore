@@ -1,0 +1,25 @@
+# Cache folders
+__pycache__/
+*.pyc
+
+# Local environment variables / secrets
+.env
+
+# Virtual environments (so you don't push thousands of external library files)
+venv/
+.venv/
+env/
+
+# IDE configurations
+.vscode/
+.idea/
+
+# Large Datasets & ML Artifacts (Highly recommended to ignore)
+*.csv
+*.json
+*.parquet
+data/
+models/
+*.pkl
+*.h5
+*.pt
